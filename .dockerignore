@@ -1,0 +1,10 @@
+.git
+.github
+.vscode
+.gitignore
+preuves
+docs
+*.log
+.env
+compose*.yaml
+README.md
